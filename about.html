@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Rosie · The POTS Coach</title>
+<meta name="description" content="Rosie Bailey lives with multiple chronic illnesses, and is a certified personal trainer and competitive physique athlete. From patient to podium.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/logo.png" alt="The POTS Coach" width="77" height="44"></a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="coaching.html">Coaching</a>
+      <a class="nav-link" href="about.html" aria-current="page">About Rosie</a>
+      <a class="nav-link" href="stories.html">Client stories</a>
+      <a class="btn btn-teal" href="book.html">Book a free call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap split about-hero">
+    <div class="stack" style="gap:24px">
+      <div class="eyebrow">About Rosie</div>
+      <h1 class="display">From patient to <span class="accent">podium.</span></h1>
+      <p class="lede">Rosie Bailey has lived with multiple chronic illnesses for most of her life. She's also a certified personal trainer and a competitive physique athlete. She knows what's possible, and what it takes to get there.</p>
+    </div>
+    <div class="photo"><img src="assets/rosie-trophy.jpg" alt="Rosie with a PCA trophy" width="720" height="1079" fetchpriority="high"></div>
+  </section>
+
+  <section class="cream">
+    <div class="stack ethos">
+      <div class="eyebrow">The POTS Coach approach</div>
+      <p class="big">Our ethos is simple: give you back your freedom. Every plan is shaped around your needs, lifestyle, values and health, and we're there on the hard days as much as the good ones.</p>
+      <p class="body">Rosie understands the unpredictability of chronic illness first-hand, and the mental battle that comes with it. That's why mindset is as central to coaching as training and nutrition. Her mission: to help you feel stronger, more capable and unrestricted by your health.</p>
+    </div>
+  </section>
+
+  <section class="wrap gallery">
+    <div><img src="assets/rosie-jump.jpg" alt="" width="724" height="1086" loading="lazy"></div>
+    <div><img class="pos-30" src="assets/rosie-stage.jpg" alt="" width="724" height="1086" loading="lazy"></div>
+    <div><img src="assets/rosie-standing.jpg" alt="" width="724" height="1086" loading="lazy"></div>
+  </section>
+</main>
+
+<section class="teal-band newsletter" aria-labelledby="newsletter-title">
+  <div class="wrap">
+    <div class="stack copy">
+      <h2 id="newsletter-title">Tips for living well with POTS, in your inbox.</h2>
+      <p>Plus first access to new courses. No spam, unsubscribe any time.</p>
+    </div>
+    <div>
+      <!-- TODO: set action="" to the mailing-list endpoint (Mailchimp, ConvertKit…) -->
+      <form data-success="newsletter-done">
+        <input name="first_name" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+        <input name="email" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
+        <button class="btn btn-ink" type="submit">Subscribe</button>
+      </form>
+      <div class="done" id="newsletter-done" tabindex="-1" role="status" hidden>You're in. Check your inbox.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap site-footer">
+  <div class="footer-top">
+    <div class="stack footer-brand">
+      <img src="assets/logo.png" alt="The POTS Coach" width="112" height="64" loading="lazy">
+      <p>For more lives unrestricted by chronic illness.</p>
+    </div>
+    <div class="footer-cols">
+      <nav class="col" aria-label="Explore">
+        <span class="col-title">EXPLORE</span>
+        <a class="plain" href="coaching.html">Coaching</a>
+        <a class="plain" href="about.html">About Rosie</a>
+        <a class="plain" href="stories.html">Client stories</a>
+        <a class="plain" href="book.html">Book a free call</a>
+      </nav>
+      <div class="col">
+        <span class="col-title">FOLLOW</span>
+        <a href="https://www.instagram.com/thepotscoach/">Instagram</a>
+        <a href="https://www.instagram.com/thepotscoachapproach/">The POTS Coach Approach</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© The POTS Coach Approach Ltd 2026 · Company no. 17273818 · Unit 6 Balfour St, Leyland PR25 2TF</span>
+    <!-- TODO: link the privacy policy -->
+    <a href="#">Privacy policy</a>
+  </div>
+</footer>
+</body>
+</html>
