@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a free call · The POTS Coach</title>
+<meta name="description" content="A relaxed, no-pressure call with Rosie Bailey about your health, your goals and how coaching would work for you.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/logo.png" alt="The POTS Coach" width="77" height="44"></a>
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link" href="coaching.html">Coaching</a>
+      <a class="nav-link" href="about.html">About Rosie</a>
+      <a class="nav-link" href="stories.html">Client stories</a>
+      <a class="btn btn-teal" href="book.html" aria-current="page">Book a free call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap split book">
+    <div class="stack book-copy">
+      <div class="eyebrow">Free consultation</div>
+      <h1 class="display">Let's talk about <span class="accent">you.</span></h1>
+      <p class="lede">A relaxed, no-pressure call with Rosie. You'll leave with clarity, whether or not you decide to work together.</p>
+      <ol class="agenda">
+        <li><span class="n">01</span><span>Your health history, symptoms and what a bad day looks like</span></li>
+        <li><span class="n">02</span><span>What you want your life to look like again</span></li>
+        <li><span class="n">03</span><span>How coaching would work for you, and what it costs</span></li>
+      </ol>
+    </div>
+    <div class="form-card">
+      <!-- TODO: set action="" to a form endpoint (e.g. Formspree) so requests reach Rosie -->
+      <form class="form" data-success="book-success">
+        <div class="form-title">Request your call</div>
+        <label class="field">Name<input name="name" autocomplete="name" required></label>
+        <label class="field">Email<input name="email" type="email" autocomplete="email" required></label>
+        <label class="field">Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+        <fieldset class="field">
+          <legend>Your conditions</legend>
+          <div class="cond-chips">
+            <label><input type="checkbox" name="conditions" value="POTS"><span>POTS</span></label>
+            <label><input type="checkbox" name="conditions" value="EDS"><span>EDS</span></label>
+            <label><input type="checkbox" name="conditions" value="MCAS"><span>MCAS</span></label>
+            <label><input type="checkbox" name="conditions" value="CFS/ME"><span>CFS/ME</span></label>
+            <label><input type="checkbox" name="conditions" value="Long COVID"><span>Long COVID</span></label>
+            <label><input type="checkbox" name="conditions" value="Dysautonomia"><span>Dysautonomia</span></label>
+          </div>
+        </fieldset>
+        <label class="field">What would you love to be able to do again?<textarea name="goal" rows="3"></textarea></label>
+        <button class="btn btn-ink" type="submit">Request my free call</button>
+      </form>
+      <div class="success" id="book-success" tabindex="-1" role="status" hidden>
+        <span class="check" aria-hidden="true">✓</span>
+        <h2>Thank you. Rosie will be in touch soon.</h2>
+        <p>Check your inbox for a link to pick a time that suits your energy.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="teal-band newsletter" aria-labelledby="newsletter-title">
+  <div class="wrap">
+    <div class="stack copy">
+      <h2 id="newsletter-title">Tips for living well with POTS, in your inbox.</h2>
+      <p>Plus first access to new courses. No spam, unsubscribe any time.</p>
+    </div>
+    <div>
+      <!-- TODO: set action="" to the mailing-list endpoint (Mailchimp, ConvertKit…) -->
+      <form data-success="newsletter-done">
+        <input name="first_name" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+        <input name="email" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
+        <button class="btn btn-ink" type="submit">Subscribe</button>
+      </form>
+      <div class="done" id="newsletter-done" tabindex="-1" role="status" hidden>You're in. Check your inbox.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap site-footer">
+  <div class="footer-top">
+    <div class="stack footer-brand">
+      <img src="assets/logo.png" alt="The POTS Coach" width="112" height="64" loading="lazy">
+      <p>For more lives unrestricted by chronic illness.</p>
+    </div>
+    <div class="footer-cols">
+      <nav class="col" aria-label="Explore">
+        <span class="col-title">EXPLORE</span>
+        <a class="plain" href="coaching.html">Coaching</a>
+        <a class="plain" href="about.html">About Rosie</a>
+        <a class="plain" href="stories.html">Client stories</a>
+        <a class="plain" href="book.html">Book a free call</a>
+      </nav>
+      <div class="col">
+        <span class="col-title">FOLLOW</span>
+        <a href="https://www.instagram.com/thepotscoach/">Instagram</a>
+        <a href="https://www.instagram.com/thepotscoachapproach/">The POTS Coach Approach</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© The POTS Coach Approach Ltd 2026 · Company no. 17273818 · Unit 6 Balfour St, Leyland PR25 2TF</span>
+    <!-- TODO: link the privacy policy -->
+    <a href="#">Privacy policy</a>
+  </div>
+</footer>
+</body>
+</html>
